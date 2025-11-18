@@ -1,0 +1,129 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV
+% LaTeX Template
+% Version 3.0 (December 17, 2022)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Author:
+% Vel (vel@latextemplates.com)
+%
+% Original author:
+% Trey Hunner (http://www.treyhunner.com/)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+	%a4paper, % Uncomment for A4 paper size (default is US letter)
+	11pt, % Default font size, can use 10pt, 11pt or 12pt
+]{resume} % Use the resume class
+
+\usepackage{ebgaramond} % Use the EB Garamond font
+\usepackage[utf8]{inputenc}
+\usepackage{multirow} 
+\usepackage{hyperref}
+
+%------------------------------------------------
+
+\name{Oleksandra Bochok} % Your name to appear at the top
+
+% You can use the \address command up to 3 times for 3 different addresses or pieces of contact information
+% Any new lines (\\) you use in the \address commands will be converted to symbols, so each address will appear as a single line.
+
+\address{Kyiv, UA} % Main address
+
+\address{osbochok.w@gmail.com} % Contact information
+
+\address{\href{https://www.linkedin.com/in/crudenesss}{LinkedIn} \\ \href{https://github.com/crudenesss}{GitHub}}
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+	
+	\textbf{National Technical University of Ukraine ``Igor Sikorsky Kyiv Polytechnic Institute"} \hfill \textit{Sep 2020 - Jun 2024} \\ 
+	Bachelor of Science in Cyber Security
+	
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Pre-graduation practice}
+
+	\begin{rSubsection}{LightIT Global}{April 2024 - May 2024}{Red Team Researcher}{Kyiv, UA}
+		\item Researched the email protection systems of Russian providers to exploit vulnerabilities for the purpose of applying cyber influence in the Ukrainian military units.
+		\item Developed software models in a form of Microsoft Documents with an embedded VBA-macros for payload delivery.
+		\item Compromised email protection systems of YandexMail by 100\% and Mail.ru - by 42.85\%.
+	\end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	TECHNICAL STRENGTHS SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Skills}
+
+    \vspace{1em}
+    \begin{list}{$\cdot$}{\leftmargin=0em} % \cdot used for bullets, no indentation
+		\setlength{\itemsep}{-0.5em} \vspace{-0.5em} % Reduce vertical spacing between items in the list for a tighter look
+        \item \textbf{Languages:} English — B2/C1, Ukrainian — Native.
+        \item \textbf{Programming languages}: Python — Intermediate, JavaScript — Beginner, Golang — Beginner.
+        \item \textbf{Web development:} Flask, Flask-SocketIO, Flask-JWT-Extended, Django, SQLAlchemy, Websockets, RESTful API consumption, JWT.
+        \item \textbf{Databases:} MySQL, MariaDB, PostgreSQL, MS SQL Server, MongoDB.
+        \item \textbf{Containerization:} Docker, Docker Compose.
+        \item \textbf{Networking}: nginx.
+        \item \textbf{Dev tools:} git, VSCode, pylint, Poetry, Typer, Thunder Client.
+        \item \textbf{Frontend:} HTML, Bootstrap.
+
+	\end{list}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	EXAMPLE SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Personal Projects}
+
+    \vspace{1em}
+    \begin{list}{$\cdot$}{\leftmargin=0em} % \cdot used for bullets, no indentation
+    \setlength{\itemsep}{-0.2em} \vspace{-0.5em} % Reduce vertical spacing between items in the list for a tighter look
+
+    \item Developed web-scraping CLI tool to retrieve POC (Proof-Of-Concept) of Common Vulnerabilities and Exposures (CVE) from GitHub by keywords in JSON. \\
+    \textbf{Used:} Python, Typer, Poetry, requests, BeautifulSoup4, selenium, Docker.
+    
+    \item Developed a chatroom web application to practice implementing real-time communications, server-side-rendered websites, best practices regarding security and git workflow, improve at writing clean code. On-going development. \\
+    \textbf{Used:} Python, Flask, Jinja, WebSockets(Flask-SocketIO), Flask-JWT-Extended, SQLAlchemy, Pillow, Poetry, pylint, JavaScript, PostgreSQL, Docker, OWASP. 
+
+    \item Developed a search system that crawled RSS feeds, processed their contents and stored data into an indexing system for fast and flexible querying and retrieval. \\
+    \textbf{Used:} Python, Flask, Elastic, feedparser.
+
+    \item Implemented classic Machine Learning inference and prediction models such as linear regression, SVM, perceptron etc to learn about Data Science. Compared the results to the models implemented in common ML toolkits. \\
+    \textbf{Used:} Jupyter, numpy, pandas, scipy, scikit-learn.
+
+    \item Set up infrastructure in AWS for a pre-existing website. \\
+    \textbf{Used:} AWS S3, EC2, DynamoDB, bash.
+
+	\end{list}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
