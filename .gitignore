@@ -1,0 +1,5 @@
+template.*
+
+# ignore everything except
+!*.cls
+!*.tex
